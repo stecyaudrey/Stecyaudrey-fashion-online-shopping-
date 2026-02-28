@@ -1,0 +1,198 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-weight: bold;
+}
+nav {
+  position: sticky;
+  top: 0;
+  padding: 15px 0;
+  background-color: black;
+  color: white;
+}
+nav ul {
+  list-style: none;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+body {
+  font-family: Arial, Sans-Serif;
+}
+.logo {
+  padding-top: 0px
+  margin-top: 0px;
+}
+nav a {
+  text-decoration: none;
+  color: white;
+}
+
+header {
+  background-image: linear-gradient(to right, royalblue, lightblue);
+  text-align: center;
+  padding-top: 250px;
+  height: 100vh;
+}
+header a {
+  color: white;
+  padding: 15px;
+  margin: 20px;
+  text-decoration: none;
+  background-color: navy;
+  display: inline-block;
+}
+#move {
+  background-color: black;
+  color: white;
+  padding: 18px;
+  text-align: center;
+}
+#collection {
+  text-align: center;
+  padding: 20px;
+  margin: 15px;
+}
+#shop {
+  text-align: center;
+  background-color: lightyellow;
+  padding: 30px;
+  margin-left: 50%;
+  
+}
+.collection-card {
+  background-color: black;
+  color: white;
+  padding: 20px;
+  margin: 40px 20px;
+  text-align: center;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  flex-wrap: wrap;
+  border-radius: 15px;
+}
+button {
+  background-color: white;
+  color: black;
+  padding: 10px;
+  margin: 20px;
+  border-radius: 15px;
+  display: inline-block;
+}
+button:hover {
+  background-color: lightblue;
+  transform: scale(1.05);
+  transition: 1.5s;
+}
+#about {
+  background-color: white;
+  color: black;
+  text-align: center;
+  padding: 15px;
+  margin: 40px;
+}
+footer {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+#contact {
+  background-color: royalblue;
+  padding: 30px;
+  text-align: center;
+}
+#contact p {
+  color: purple;
+}
+img {
+  width: 100%;
+margin-bottom: 30px;
+border-radius: 15px;
+}
+#contact a {
+  color: lightyellow;
+}
+#contact a:hover {
+  color: green;
+}
+.shop-home {
+  color: white;
+  height: 50%;
+  padding: 150px 0;
+  background-image: linear-gradient(to left, navy, royalblue);
+}
+.products {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.shop-body {
+  background-image: linear-gradient(to left, white, grey);
+}
+.product-grid {
+  background-color: lightyellow;
+  font-weight: bold;
+  border-radius: 19px;
+  padding: 20px;
+  margin-top: 50px;
+
+}
+.filter {
+  color: white;
+  text-align: center;
+}
+.product-grid img {
+  width: 350px;
+  height: 75%%;
+}
+.input {
+  text-align: center;
+  padding: 30px;
+  background-color: royalblue;
+  color: white;
+}
+.newsletter {
+  text-align: center;
+  padding: 40px;
+  margin-top: 30px;
+}
+.sub-btn {
+  background-color: red;
+  color: white;
+  display: inline-block;
+}
+.price {
+  font-family: Monospace;
+  color: navy;
+  padding: 10px;
+  margin: 10px;
+  font-size: 25px;
+  background: yellow;
+}
+.cart-html {
+  background-image: linear-gradient(to right, black, royalblue);
+  color: white;
+  margin: 20px;
+  padding: 20px;
+}
+#email {
+  width: 70%;
+  padding: 20px;
+  font-size: 20px;
+}
+@media (min-width: 768px) {
+  .products {
+    flex-wrap: wrap;
+    justify-content: center;
+    flex-direction: row;
+  }
+  .product-card {
+    width: 40%;
+    
+  }
+}
